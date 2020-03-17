@@ -1,4 +1,4 @@
-Thank you very much for your interest in this effort.  The initiative was started on Sunday, March 15 and we are working to get as many people together to make this a reality quickly as possible.
+Thank you very much for your interest in this effort.  The initiative was started on Sunday, March 15 and we are working to get as many people together as possible to quickly make this a reality.
 
 ## Tech Stack
 

@@ -6,7 +6,7 @@ One of the key needs is to get this out quickly so we are trying to utilize as m
 
 ## Where to Start
 
-There are three projects in this repo.  Design, Marketing and [Development](https://github.com/CV19Assist/app/projects/1).  Whichever one is of interest, please see that project for tasks that need help.  Please announce on the #tech slack channel if you are interested in an item and Farhan will work on setting the right permissions for you to take it.
+This repo has [a single project](https://github.com/CV19Assist/app/projects/1) with all the work items that we have identified so far.  You can filter by different categories, e.g., [label:design](https://github.com/CV19Assist/app/projects/1?card_filter_query=label%3Adesign) or [label:content](https://github.com/CV19Assist/app/projects/1?card_filter_query=label%3Acontent). If there is something of interest, please announce on the [#tech slack channel](https://cv19assist.slack.com/archives/CV48FBNJF) and Farhan will work on setting the right permissions for you to take it.
 
 ## Coding
 

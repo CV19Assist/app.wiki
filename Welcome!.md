@@ -6,4 +6,4 @@ One of the key needs is to get this out quickly so we are trying to utilize as m
 
 ## Where to Start
 
-There are three projects in this repo.  Design, Marketing and [Development](https://github.com/CV19Assist/app/projects/1).  Whichever one is of interest, please see that project for tasks that need help.
+There are three projects in this repo.  Design, Marketing and [Development](https://github.com/CV19Assist/app/projects/1).  Whichever one is of interest, please see that project for tasks that need help.  Please announce on the #tech slack channel if you are interested in an item and Farhan will work on setting the right permissions for you to take it.

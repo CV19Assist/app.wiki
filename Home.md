@@ -1,1 +1,1 @@
-Welcome to the app wiki!
+Please start on the Welcome page.

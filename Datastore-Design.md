@@ -1,6 +1,0 @@
-
-## Collections
-
-### Users
-
-### Tasks
